@@ -9,7 +9,7 @@ function Navbar() {
     logout();
     navigate("/login");
   };
-
+//mercy
   return (
     <nav className="navbar">
       <strong>Student Manager</strong>
