@@ -4,7 +4,6 @@ import { useAuth } from "../context/AuthContext";
 function Navbar() {
   const { user, logout } = useAuth();
   const navigate = useNavigate();
-  //this my program
   if (!user) return null;
   const handleLogout = () => {
     logout();
